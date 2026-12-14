@@ -73,7 +73,7 @@ The settings page writes these CSS custom properties on
 
 ## Compatibility and limitations
 
-- Built against **DSH 0.2.2-rc.5**. Surfaces are matched by class-name fragments
+- Verified on **DSH 0.2.2-rc.5** and **0.3.0-rc.1** (the 0.3.0 release changed no theme surface; no code change was needed). Surfaces are matched by class-name fragments
   and data attributes the shell renders today (`sidebarCol`, `[data-slot]`,
   `_card` inside `[data-composer-seat]`, `header[data-window-drag]`,
   `[data-menu-material]`, `[data-shortcut-modal="settings"]`). A future release

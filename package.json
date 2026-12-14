@@ -1,6 +1,6 @@
 {
   "name": "@local/dsh-liquid-glass",
-  "version": "1.5.1",
+  "version": "1.5.2",
   "private": true,
   "type": "module",
   "description": "Translucent liquid-glass materials for the DSH web interface.",

@@ -58,7 +58,7 @@ DSH 桌面端实际运行时的设置页与玻璃面板（浅色主题；壁纸�
 
 ## 兼容性与限制
 
-- 针对 **DSH 0.2.2-rc.5** 编写。选择器依赖当前渲染的类名片段与 data 属性
+- 在 **DSH 0.2.2-rc.5** 与 **0.3.0-rc.1** 上验证通过（0.3.0 没有改动主题表面，代码无需适配）。选择器依赖当前渲染的类名片段与 data 属性
   （`sidebarCol`、`[data-slot]`、`[data-composer-seat]` 里的 `_card`、
   `header[data-window-drag]`、`[data-menu-material]`、`[data-shortcut-modal="settings"]`），
   未来版本若改名，会退回原生样式而不是报错。
